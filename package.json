@@ -1,0 +1,8 @@
+{
+  "name": "nexus-fullstack",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ]
+}
